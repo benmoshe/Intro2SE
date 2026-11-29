@@ -15,6 +15,10 @@ https://docs.google.com/document/d/14_jicoe6Cy0URttLHZS8wWPrPN0YX39p/edit?usp=sh
 
 5.1-5.4: Improve one of the above assignments (e.g., use CUDA to improve Ex1). 
 
+https://docs.google.com/forms/d/e/1FAIpQLSfXjpS6NvCvFjyhF8ye9FaVltIFr2mEaXZBD0weHm2tgg-HXQ/viewform?usp=publish-editor
+
+Additional options for course project (in case you are brave!):
+
 5.5-5.8: Embedded: Nano satellite, Meshtastic vs Meshcore, Android Sensor log, Tiny ML.
 
 5.9-5.10 Cyber:  RE on Drones. Tac5G, RE Gaming
