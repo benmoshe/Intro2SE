@@ -40,10 +40,19 @@ https://ariel-ac-il.zoom.us/rec/share/B4dal1jjt8D0CcIuqAlaGkLmNXX4p7klsqp_kFPAn-
 
 https://ariel-ac-il.zoom.us/rec/share/2W7G9vBdh89Ykm2e1mmYhM4kNVVzg9-swct2iJ4N15fhpX-OvyBmZEAJNn8X6iJx.HyWPSzTC2XBLBXwE?from=hub
 
-Class 6a: SpecKit lecture (Dr. Rony Ronen)  --> SpecKit
+Class 6: SpecKit lecture (Dr. Rony Ronen)  --> SpecKit
 
 https://github.com/ronyronen/speckit-claude-presentation
 
 Lecture recording: https://ariel-ac-il.zoom.us/rec/share/0XiW4XhEor40b0s0Q4Pl-H04i7ZQvpNwd9CEZBQY5osHZ-Ea6tKYC_tdtLwoGs3j.QjoaFQ8dOwVeTlL-?from=hub
+
+https://ariel-ac-il.zoom.us/rec/share/2AKdOLQxJkDdZxpRw8Z4hX0kOs5NyiHSoclPLfjwWLfKfZsSd-yrfW0SRDqHcQwC.EJoFcgRKKlOhYGZN?from=hub
+
+
+Class 7:
+
+https://ariel-ac-il.zoom.us/rec/share/SVqBIyvM7eBHxZYnNPHkDMLc7zNdzLFnt7TfDo9zJuMhiUybbxTJke8RYjJNcrqR.sDMXzTVBUJhpdoSy?from=hub
+
+
 
 
