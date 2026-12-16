@@ -10,11 +10,13 @@ https://docs.google.com/document/d/1J5LF6BMzixGN7_mXXcP8eMa_RL1XAli6/edit?usp=sh
 
 Ex3 Submission (due to 27.12.2026): https://docs.google.com/forms/d/e/1FAIpQLSezlwi6SciQEW266JQsZBQKbr1Wy_wqXqnZ_jhzR0HenuHvgA/viewform?usp=publish-editor
 
+https://docs.google.com/forms/d/e/1FAIpQLSezlwi6SciQEW266JQsZBQKbr1Wy_wqXqnZ_jhzR0HenuHvgA/viewform?usp=dialog
+
 Ex4: Real-time control - Physical gaming:
 https://docs.google.com/document/d/14_jicoe6Cy0URttLHZS8wWPrPN0YX39p/edit?usp=sharing&ouid=113711744349547563645&rtpof=true&sd=true
 
-Ex4 Submission (due to 27.12.2026): 
-https://docs.google.com/forms/d/e/1FAIpQLScsofjKLshriYB7lTKLgNcZDlvJEHJUfJ3eETD0Z5JIajknFw/viewform?usp=publish-editor
+https://docs.google.com/forms/d/e/1FAIpQLScsofjKLshriYB7lTKLgNcZDlvJEHJUfJ3eETD0Z5JIajknFw/viewform?usp=dialog
+
 
 #x5 Course Project:
 
