@@ -53,6 +53,22 @@ Class 7:
 
 https://ariel-ac-il.zoom.us/rec/share/SVqBIyvM7eBHxZYnNPHkDMLc7zNdzLFnt7TfDo9zJuMhiUybbxTJke8RYjJNcrqR.sDMXzTVBUJhpdoSy?from=hub
 
+Class 8-10:
+https://ariel-ac-il.zoom.us/rec/share/zOK2h11DLWiZITvlvoMMjZ3SQJzYHTdW7hBaUCDfULGc5xAWcJ4txC9v09V5qDHs.v7iLfKdpi1bvdWUB?from=hub
+
+https://ariel-ac-il.zoom.us/rec/share/sD-0BqveSqL1rN_SM_yQrG_2RaVRiusKYwEi_egsJcFHE99CAwKc4d1fTuHMOA.Qd6eCOgJyrIzTiiZ?from=hub
+
+https://ariel-ac-il.zoom.us/rec/share/4yhrQuOioX9mhFVxezjewYe40YHcYHIQTh4qZMLqJ4RrjuIouemVEdEF7J2zxtC3.4T9sGE1zFF7YVHkU?from=hub
+
+https://ariel-ac-il.zoom.us/rec/share/0zkkxqQE6ViWrU4GBkTgz7OX4hSMthiEKkPvEh3mVu6nhaDFpfl_9SH2pzF1e8nW.rPX5yZA8fKigBOk9?from=hub
+
+https://ariel-ac-il.zoom.us/rec/share/NjVECaMqyD77uZwKZ35hTD4GBY9TbmxcqPBI86sZcdz2FYMeyI1AHimqBItb3fgR.30I_6-iF99gloA8T?from=hub
+
+https://ariel-ac-il.zoom.us/rec/share/OIBkexHZSOpcA7u-dm9BPICxFTPD5JJqRXLIRIcb6bglElBEFtTg6UQER06yyMcu.YX3LOezk6U6RDGHX?from=hub
+
+Presentation: https://drive.google.com/file/d/1Np3SSoiVaMNDoKTua5JXyrrEM5DBBjkO/view?usp=sharing
+
+
 
 
 
