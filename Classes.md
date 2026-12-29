@@ -68,6 +68,20 @@ https://ariel-ac-il.zoom.us/rec/share/OIBkexHZSOpcA7u-dm9BPICxFTPD5JJqRXLIRIcb6b
 
 Presentation: https://drive.google.com/file/d/1Np3SSoiVaMNDoKTua5JXyrrEM5DBBjkO/view?usp=sharing
 
+Class 11-12:
+
+
+
+https://ariel-ac-il.zoom.us/rec/share/CWPyuEXy5mROLJ5UnkCDPi3VV_ZlUOUmUc0sfh4vdPcHAXPo8kaxLRKOQYHjYAWn.wnCD2oED3RQxKzL3?from=hub
+
+https://ariel-ac-il.zoom.us/rec/share/ZEj2iTScW_jgn7fWQA9PKEvcv-x31LtARNCovbCnejCxUpYkIt4ZSeomZ5xhF-zU.egIuylGeFwvBpmiD?from=hub
+
+https://ariel-ac-il.zoom.us/rec/share/PFzkd-r_uPn8snmhVvTSqiM5FEWJfcLsyIN1bbkbNPO7TMu6hl0Noc8KIZODG1gB.vP17cPJCQwAhEXZl?from=hub
+
+https://ariel-ac-il.zoom.us/rec/share/EC2KKXyD6XxDKEABtv-3pD_CPOqm_jzGiEoSsfUO5ooa4MUcWNPcRt30GNEI8p9P.uVWiTUCQQqAS9fLT?from=hub
+
+https://ariel-ac-il.zoom.us/rec/share/aBJHzVU90igRVU__28njZa4cPZRMOa9tydioMJgsQr0IKTy3u08QFLiKr-jH3ZqL.whSeBv1cDpkEZAZn?from=hub
+
 
 
 
