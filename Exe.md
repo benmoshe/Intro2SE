@@ -24,16 +24,14 @@ https://docs.google.com/forms/d/e/1FAIpQLScsofjKLshriYB7lTKLgNcZDlvJEHJUfJ3eETD0
 
 https://docs.google.com/forms/d/e/1FAIpQLSfXjpS6NvCvFjyhF8ye9FaVltIFr2mEaXZBD0weHm2tgg-HXQ/viewform?usp=publish-editor
 
-Additional options for course project (in case you are brave!):
 
-5.5-5.8: Embedded: Nano satellite, Meshtastic vs Meshcore, Android Sensor log, Tiny ML.
-
-5.9-5.10 Cyber:  RE on Drones. Tac5G, RE Gaming
-
-5.11-1.3 Software Eng': Photogrammetry,  Unreal, Simulation 
 
 Choose your course presentation time slot: 
 https://docs.google.com/forms/d/e/1FAIpQLSejV63LjTq5iBtfwpOWjRFtCDdJSiLXitivwjl3xe-0S-0Vyg/viewform?usp=publish-editor
 
 See here for available slots: 
 https://docs.google.com/spreadsheets/d/1H02hr1mmaftnepFrj6iC5Pj5OxusAvTod22RN9DBNWQ/edit?usp=sharing
+
+List of all Ex3, Ex4, Projects:
+
+https://docs.google.com/spreadsheets/d/1NzOMUBuEm3H8VEDSvbZvvveLvawj_p5oq1qCBpoYxVA/edit?usp=sharing
